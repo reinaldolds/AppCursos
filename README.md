@@ -13,3 +13,6 @@ App mobile para exibição de cursos com navegação entre telas e integração 
   - Estilização: StyleSheet
   - Segurança: Arquivo ".env" para proteção de dados sensíveis não versionado no repositório através do gitignore.
 
+![Descrição da imagem](.AppCursos/aula03-rn-20252>/assets/img/react_img1.jpeg)
+
+![Descrição da imagem](.AppCursos/aula03-rn-20252>/assets/img/react_img2.jpeg)
